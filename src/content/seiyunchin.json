@@ -1,0 +1,347 @@
+{
+  "kata": {
+    "name": "Seiyunchin",
+    "nameJapanese": "Seiyunchin",
+    "kanji": "制引戦",
+    "translation": "Control, Stop and Pull - Unbalance in Combat",
+    "translationDanish": "Kontrollere, standse og trække - udbalancere i kamp",
+    "level": "Advanced"
+  },
+  "commonInfo": {
+    "attackerStart": "Zenkutsu dachi",
+    "defenderStart": "Heiko dachi",
+    "defaultAttack": "Chudan Oi Zuki",
+    "defaultDirection": "Outside (unless specified otherwise)",
+    "notes": [
+      "Hyphen (-) separates multiple consecutive techniques",
+      "Forward slash (/) separates consecutive techniques using the same hand"
+    ]
+  },
+  "nervePoints": {
+    "ganka": {
+      "name": "Ganka",
+      "location": "Solar Plexus level on the breastbone line",
+      "description": "Pressure point at solar plexus level in nipple line"
+    },
+    "jinchu": {
+      "name": "Jinchu",
+      "location": "Just below the nose, between nose and upper lip",
+      "description": "Philtrum pressure point"
+    },
+    "denko": {
+      "name": "Denko",
+      "location": "At the rib edge",
+      "description": "Floating rib pressure point"
+    }
+  },
+  "bunkai": [
+    {
+      "number": 1,
+      "title": "Defense Against Double Wrist Grab",
+      "attack": {
+        "description": "Double wrist grab",
+        "japanese": "Morote Te Kubi Tori",
+        "translation": "Both hands wrist grab"
+      },
+      "defense": {
+        "stance": "Shiko Dachi",
+        "steps": [
+          "Start in Heiko Dachi",
+          "Morote Gedan Harai Uke (both hands downward sweeping block)",
+          "Transition to Shiko Dachi",
+          "Gedan Mae Ashi Kin Geri (front foot sweep to groin)"
+        ]
+      },
+      "details": {
+        "timing": "Break grip with downward sweep, immediately transition to kick",
+        "keyPoints": [
+          "Morote Gedan Harai Uke breaks the double grip",
+          "Shiko Dachi provides stable base",
+          "Mae Ashi uses front foot for quick strike to groin"
+        ]
+      }
+    },
+    {
+      "number": 2,
+      "title": "Defense Against Chest Strike with Finger Thrust",
+      "attack": {
+        "description": "Strike to chest",
+        "japanese": "Chudan Oi Zuki",
+        "translation": "Middle level lunge punch"
+      },
+      "defense": {
+        "steps": [
+          "Start in Heiko Dachi",
+          "Sukui Uke (scooping block)",
+          "Hiki Uke (pulling block) [same hand as Sukui Uke]",
+          "Chudan Hira Nukite Zuki (middle level flat finger thrust to ribs)"
+        ]
+      },
+      "details": {
+        "timing": "Scoop and pull, then thrust",
+        "keyPoints": [
+          "Sukui Uke scoops attack upward",
+          "Hiki Uke pulls attacker off balance (same hand technique)",
+          "Hira Nukite uses flat fingers to thrust to ribs"
+        ]
+      }
+    },
+    {
+      "number": 3,
+      "title": "Defense with Palm Press and Knuckle Strike",
+      "attack": {
+        "description": "Strike to chest",
+        "japanese": "Chudan Oi Zuki",
+        "translation": "Middle level lunge punch"
+      },
+      "defense": {
+        "steps": [
+          "Start in Heiko Dachi",
+          "Shotei Osae Uke (palm heel pressing block)",
+          "Chudan Nakadaka Ippon Ken (middle level one-knuckle fist to sternum)",
+          "Hojo Oshi (supporting push)"
+        ]
+      },
+      "details": {
+        "target": "Sternum with single knuckle strike",
+        "timing": "Press block, then precise strike with support",
+        "keyPoints": [
+          "Shotei Osae Uke uses palm to press down on attack",
+          "Nakadaka Ippon Ken is precise single-knuckle strike",
+          "Hojo Oshi adds support and power to the technique"
+        ]
+      }
+    },
+    {
+      "number": 4,
+      "title": "Defense with Palm Block and Elbow to Neck",
+      "attack": {
+        "description": "Strike to chest",
+        "japanese": "Chudan Oi Zuki",
+        "translation": "Middle level lunge punch"
+      },
+      "defense": {
+        "steps": [
+          "Start in Heiko Dachi",
+          "Shotei Osae Uke (palm heel pressing block) [reverse/opposite side]",
+          "Kubi Tsukami Hiki (neck grab and pull) [same hand]",
+          "Age Hiji Ate (rising elbow strike to neck)"
+        ]
+      },
+      "details": {
+        "target": "Neck with elbow strike",
+        "timing": "Block, grab and pull, then elbow strike",
+        "keyPoints": [
+          "Reverse Shotei Osae Uke blocks from opposite side",
+          "Kubi Tsukami Hiki grabs neck and pulls attacker down",
+          "Age Hiji Ate rises into neck as attacker is pulled"
+        ]
+      }
+    },
+    {
+      "number": 5,
+      "title": "Defense with Side Block and Swing Strike",
+      "attack": {
+        "description": "Strike to chest",
+        "japanese": "Chudan Oi Zuki",
+        "translation": "Middle level lunge punch"
+      },
+      "defense": {
+        "steps": [
+          "Start in Heiko Dachi",
+          "Chudan Yoko Uke (middle level side block)",
+          "Kaishu Furi Uchi (open hand swing strike to neck)"
+        ]
+      },
+      "details": {
+        "target": "Neck with open hand swing",
+        "timing": "Block to side, then swing strike",
+        "keyPoints": [
+          "Chudan Yoko Uke deflects attack to the side",
+          "Kaishu uses open hand for striking",
+          "Furi Uchi is a swinging motion to neck"
+        ]
+      }
+    },
+    {
+      "number": 6,
+      "title": "Defense Against Chest Strike with Supporting Block",
+      "attack": {
+        "description": "Strike to chest",
+        "japanese": "Chudan Oi Zuki",
+        "translation": "Middle level lunge punch"
+      },
+      "defense": {
+        "steps": [
+          "Start in Heiko Dachi",
+          "Chudan Hojo Uke (middle level supporting block)",
+          "Hiki Uke (pulling block) [same hand]",
+          "Gedan Harai Uke (lower level sweeping block/hammer strike)"
+        ]
+      },
+      "details": {
+        "timing": "Supporting block with pull, then downward strike",
+        "keyPoints": [
+          "Chudan Hojo Uke uses one hand to support the other in blocking",
+          "Hiki Uke pulls attacker off balance",
+          "Gedan Harai Uke transitions to downward hammer strike"
+        ]
+      }
+    },
+    {
+      "number": 7,
+      "title": "Defense Against High and Low Combination with Throw",
+      "attack": {
+        "description": "Head strike followed by front kick",
+        "japanese": "Jodan Oi Zuki, Chudan Mae Geri",
+        "translation": "Upper level lunge punch, middle level front kick"
+      },
+      "defense": {
+        "steps": [
+          "Start in Heiko Dachi",
+          "Jodan Age Uke (upper level rising block)",
+          "Gedan Sukui Uke (lower level scooping block against kick)",
+          "Nage Waza (throwing technique)",
+          "Otoshi Zuki (drop punch)"
+        ]
+      },
+      "details": {
+        "timing": "Block high, scoop low, throw and strike",
+        "keyPoints": [
+          "Age Uke blocks the initial head strike",
+          "Sukui Uke scoops the incoming kick",
+          "Nage Waza throws attacker using the scooped leg",
+          "Otoshi Zuki finishes with downward strike"
+        ],
+        "notes": "Demonstrates defense against combination attack"
+      }
+    },
+    {
+      "number": 8,
+      "title": "Defense Against Double Strike Combination",
+      "attack": {
+        "description": "Chest strike followed by head reverse punch",
+        "japanese": "Chudan Oi Zuki, Jodan Gyaku Zuki",
+        "translation": "Middle level lunge punch, upper level reverse punch"
+      },
+      "defense": {
+        "steps": [
+          "Start in Heiko Dachi",
+          "Chudan Shotei Otoshi Uke (middle level palm heel dropping block)",
+          "Jodan Uchi Uke (upper level inside block)",
+          "Jodan Uraken Uchi (upper level back fist strike) [same hand]"
+        ]
+      },
+      "details": {
+        "timing": "Block first strike with palm, block second with forearm, counter with back fist",
+        "keyPoints": [
+          "Shotei Otoshi Uke uses palm to drop first attack down",
+          "Uchi Uke blocks the follow-up punch from inside",
+          "Uraken Uchi counters with same hand as the block"
+        ]
+      }
+    },
+    {
+      "number": 9,
+      "title": "Defense Against Mid-Low Combination",
+      "attack": {
+        "description": "Chest strike followed by lower reverse punch",
+        "japanese": "Chudan Oi Zuki, Gedan Gyaku Zuki",
+        "translation": "Middle level lunge punch, lower level reverse punch"
+      },
+      "defense": {
+        "steps": [
+          "Start in Heiko Dachi",
+          "Chudan Yoko Uke (middle level side block)",
+          "Hiki Uke (pulling block) [same hand]",
+          "Gedan Harai Uke (lower level sweeping block)",
+          "Age Zuki (rising punch)",
+          "Jodan Uraken Uchi (upper level back fist strike)"
+        ]
+      },
+      "details": {
+        "timing": "Block and pull first, sweep second, then double counter",
+        "keyPoints": [
+          "Yoko Uke deflects first strike to side",
+          "Hiki Uke pulls attacker off balance",
+          "Harai Uke sweeps lower attack away",
+          "Age Zuki and Uraken Uchi form combination counter"
+        ]
+      }
+    },
+    {
+      "number": 10,
+      "title": "Defense Against Rear Clinch",
+      "attack": {
+        "description": "Rear bear hug/clinch",
+        "japanese": "Ushiro Shimeru",
+        "translation": "Rear strangle/clinch"
+      },
+      "defense": {
+        "steps": [
+          "Hiji Age (raise elbows)",
+          "Toki Waza (escape technique)",
+          "Ushiro Hiji Ate (rear elbow strike)"
+        ]
+      },
+      "details": {
+        "timing": "Raise elbows to create space, escape, counter with elbow",
+        "keyPoints": [
+          "Hiji Age raises elbows to break grip and create space",
+          "Toki Waza is the escape movement",
+          "Ushiro Hiji Ate strikes backward with elbow"
+        ],
+        "notes": "Demonstrates defense from rear attack"
+      }
+    },
+    {
+      "number": 11,
+      "title": "Defense with Palm Press and Back Fist",
+      "attack": {
+        "description": "Strike to chest",
+        "japanese": "Chudan Oi Zuki",
+        "translation": "Middle level lunge punch"
+      },
+      "defense": {
+        "steps": [
+          "Start in Heiko Dachi",
+          "Shotei Osae Uke (palm heel pressing block)",
+          "Jodan Uraken Uchi (upper level back fist strike)"
+        ]
+      },
+      "details": {
+        "timing": "Press block downward, immediately counter to head",
+        "keyPoints": [
+          "Shotei Osae Uke presses attack downward",
+          "Jodan Uraken Uchi targets head with back fist",
+          "Quick transition from defense to offense"
+        ]
+      }
+    },
+    {
+      "number": 12,
+      "title": "Defense Against Double Lapel Grab",
+      "attack": {
+        "description": "Double lapel/collar grab",
+        "japanese": "Morote Eri Tsukami",
+        "translation": "Both hands collar/lapel grab"
+      },
+      "defense": {
+        "steps": [
+          "Start in Heiko Dachi",
+          "Morote Kuri Uke (both hands circular block to break grip)",
+          "Jodan Nukite Zuki (upper level finger thrust to neck)"
+        ]
+      },
+      "details": {
+        "target": "Neck with finger thrust",
+        "timing": "Circle to break grip, immediately thrust to throat",
+        "keyPoints": [
+          "Morote Kuri Uke uses circular motion with both hands",
+          "Break the double grip with rotational force",
+          "Jodan Nukite targets throat/neck area"
+        ]
+      }
+    }
+  ]
+}
