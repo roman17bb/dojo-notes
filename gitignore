@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+
+# Build outputs (we commit /docs/ for GitHub Pages)
+# But ignore other potential build artifacts
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.bak
+*.cache
+.temp/
+
+# Testing
+coverage/
+.nyc_output/
+*.test.html
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Miscellaneous
+*.zip
+*.tar.gz
+scratch/
+notes/
